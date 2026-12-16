@@ -1,0 +1,43 @@
+{
+    "input_path": "data/raw/retail_customer_profiles.csv",
+    "interim_path": "data/interim/",
+    "output_path": "data/processed/",
+    "features": [
+        "annual_spend_usd",
+        "avg_basket_items",
+        "visit_freq_month",
+        "discount_rate_pct",
+        "return_rate_pct",
+        "loyalty_score",
+        "satisfaction_score",
+        "avg_order_value_usd"
+    ],
+    "random_seed": 42,
+    "numeric_imputation": "median",
+    "categorical_imputation": "most_frequent",
+    "scaling": "StandardScaler",
+    "pca": {
+        "variance_threshold": 0.85,
+        "svd_solver": "full",
+        "selected_components": 3,
+        "retained_variance": 0.8749103199602001
+    },
+    "clustering": {
+        "algorithm": "KMeans",
+        "k_values": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+        ],
+        "final_k": 2,
+        "n_init": 10,
+        "random_state": 42,
+        "input": "PCA-reduced standardized features",
+        "selection_method": "combined metric ranks"
+    }
+}
