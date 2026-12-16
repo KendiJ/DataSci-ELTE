@@ -1,0 +1,26 @@
+{
+    "random_seed": 42,
+    "target": "churn_label",
+    "features": [
+        "age",
+        "tenure_months",
+        "monthly_charge",
+        "support_tickets",
+        "contract_type",
+        "internet_service",
+        "autopay"
+    ],
+    "numerical_imputation": "median",
+    "categorical_imputation": "most_frequent",
+    "encoding": "one-hot",
+    "scaling": false,
+    "best_model": "Decision Tree",
+    "decision_tree_params": {
+        "model__max_depth": 8
+    },
+    "naive_bayes_params": {
+        "model__var_smoothing": 1e-11
+    },
+    "input_path": "data/raw/Customer_Churn_raw.csv",
+    "output_path": "data/processed/"
+}

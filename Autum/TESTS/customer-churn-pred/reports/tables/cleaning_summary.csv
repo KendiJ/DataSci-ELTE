@@ -1,0 +1,10 @@
+Item,Results
+Original rows,734
+Cleaned rows,720
+Duplicates removed,14
+Numerical transformations,"monthly_charge, support_tickets"
+Categorical transformations,contract_type
+Date transformations,signup_date
+Numerical missing values,Median imputation planned
+Categorical missing values,Most frequent imputation planned
+Categorical encoding,One-hot encoding planned
