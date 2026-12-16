@@ -1,0 +1,4 @@
+Dataset,Rows,Percentage
+Training,504,70.0
+Validation,108,15.0
+Testing,108,15.0
